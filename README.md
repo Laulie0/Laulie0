@@ -38,9 +38,3 @@ Building things, solving problems, and constantly evolving.
 
 ## GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Laulie0&show_icons=true&count_private=true&theme=default" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laulie0&layout=compact&theme=default" alt="Most used languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Laulie0&theme=default" alt="GitHub Streak" />
-
